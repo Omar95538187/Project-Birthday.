@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Card</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+    <h1>Hello there happy Birthday🎈🎈🎈 </h1>
+
+    <input id="nameInput" placeholder="Enter your name">
+    <button onclick="go(2)">Start</button>
+
+    <div class="balloons"></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+    <h2>Is today your birthday?</h2>
+    <button onclick="go(3)">Yes</button>
+    <button onclick="go(1)">No</button>
+</div>
+
+<!-- PAGE 3 MESSAGE -->
+<div class="page" id="p3">
+    <div class="box">
+        <h1>💌 Message</h1>
+        <p>
+            <br><br>
+           Happy Birthday.
+مع مرور الوقت يتم تذكيرنا بان كل عام هو هدية ومسؤلية على حد سواء  اتمنى لكم عاما سعيدا مليان ب  تحقيق الذات و الاهداف والسعادة 
+
+        </p>
+
+        <button onclick="go(4)">Continue 🎁</button>
+    </div>
+</div>
+
+<!-- PAGE 4 GIFTS -->
+<div class="page" id="p4">
+    <h1>🎁 Gifts</h1>
+
+    <div class="card" onclick="flip(this)">
+        <div class="inner">
+            <div class="front">Gift 1</div>
+            <div class="back">You are stronger than you think</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="flip(this)">
+        <div class="inner">
+            <div class="front">Gift 2</div>
+            <div class="back">Your future is bright</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="flip(this)">
+        <div class="inner">
+            <div class="front">Gift 3</div>
+            <div class="back">Stop doubting yourself</div>
+        </div>
+    </div>
+
+    <button onclick="go(5)">Finish 🎉</button>
+</div>
+
+<!-- PAGE 5 FINAL -->
+<div class="page" id="p5">
+    <h1 id="finalTitle">🎉 Happy Birthday  🎉</h1>
+    <div id="balloons"></div>
+
+    <button onclick="go(1)">Restart</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
